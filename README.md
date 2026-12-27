@@ -1,11 +1,11 @@
 # Hi, I'm Dheeraj Patel 👋
 
-<h3 align="center">Java Backend & Full-Stack Software Engineer</h3>
+<h3 align="center">Founder at KodeCapsule | Java Backend & Full-Stack Software Engineer</h3>
 
 <p align="center">
-  Founder of <a href="https://www.kodecapsule.com/"><b>KodeCapsule</b></a> · Java · Spring Boot · REST APIs · Application Security
+  Building software products, developing scalable applications, and helping businesses solve technology challenges.
   <br/>
-  Open to full-time Java Backend and Full-Stack Software Engineering opportunities.
+  Open to full-time opportunities, freelance projects, and client collaborations.
 </p>
 
 <p align="center">
@@ -13,12 +13,17 @@
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://dheeraj9307.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-24292F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-View-24292F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://www.kodecapsule.com/">
+    <img src="https://img.shields.io/badge/KodeCapsule-Company-E53935?style=for-the-badge" alt="KodeCapsule"/>
   </a>
   <a href="mailto:dheeraj.patel1602@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Hire%20Me-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact"/>
   </a>
 </p>
+
+---
 
 ---
 
