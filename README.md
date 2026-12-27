@@ -2,13 +2,13 @@
 
 ### Java Backend & Full-Stack Software Engineer
 
-I am a Software Engineer specializing in Java, Spring Boot, backend engineering, REST API development, application security, and full-stack application development.
+Software Engineer specializing in Java, Spring Boot, backend development, REST APIs, application security, and full-stack application development.
 
-I enjoy building scalable applications, solving backend engineering challenges, and developing products that help developers learn, connect, and grow.
+I enjoy building scalable applications, solving engineering challenges, and developing products that help developers learn, connect, and grow.
 
 - 🚀 Founder & Independent Developer at **KodeCapsule**
-- ☕ Focused on Java, Spring Boot, REST APIs, and backend development.
-- 🤖 Built a Retrieval-Augmented Generation (RAG) application for PDF question answering.
+- ☕ Focused on Java, Spring Boot, REST APIs, and backend engineering.
+- 🤖 Developed a Retrieval-Augmented Generation (RAG) application for PDF question answering.
 - 🔐 Interested in application security, authentication, testing, and clean architecture.
 - 💼 Open to full-time opportunities in Java Backend and Full-Stack Software Engineering.
 
@@ -18,31 +18,41 @@ I enjoy building scalable applications, solving backend engineering challenges, 
 
 ### Programming Languages
 
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts" alt="Java, Python, JavaScript and TypeScript" />
+</p>
 
 ### Backend Development
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=spring" alt="Spring Framework" />
+</p>
 
-
-Spring Boot · Spring MVC · Spring Security · Spring Data JPA · Hibernate · REST APIs · Microservices Concepts
+Spring Boot · Spring MVC · Spring Security · Spring Data JPA · Hibernate · REST APIs · Microservices Concepts · Maven
 
 ### Frontend Development
 
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" alt="React, Next.js, HTML, CSS and Tailwind CSS" />
+</p>
 
 React · Next.js · TypeScript · JavaScript · Tailwind CSS · Axios · Zustand
 
 ### Databases & Caching
 
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,redis" alt="MySQL, MongoDB and Redis" />
+</p>
 
 MySQL · MongoDB · Redis · ChromaDB
 
-### Cloud, DevOps & Tools
+### Cloud, DevOps & Development Tools
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github,jenkins" alt="AWS, Docker, Linux, Git, GitHub and Jenkins" />
+</p>
 
-
-AWS · EC2 · S3 · Docker · Linux · Jenkins · Maven · Git · GitHub · CI/CD · SVN
+AWS · EC2 · S3 · Docker · Linux · Jenkins · CI/CD · Git · GitHub · SVN
 
 ### Testing & API Development
 
@@ -54,11 +64,13 @@ Apache Kafka Concepts · Producers · Consumers · Topics · Partitions · WebSo
 
 ### Security & Authentication
 
-JWT · Refresh Tokens · OAuth 2.0 · Google OAuth · GitHub OAuth · Authentication · Authorization · XML Parser Security · XXE Prevention
+JWT · Refresh Tokens · OAuth 2.0 · Google OAuth · GitHub OAuth · Authentication · Authorization · XML Parser Security · XXE Prevention · Input Validation
 
 ### AI & RAG Development
 
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" />
+</p>
 
 Python · FastAPI · LangChain · Ollama · Embeddings · Vector Search · ChromaDB · PDF Processing
 
@@ -72,21 +84,23 @@ Python · FastAPI · LangChain · Ollama · Embeddings · Vector Search · Chrom
 
 KodeCapsule is a developer-focused ecosystem designed to help developers learn programming, build projects, discover developer tools, and connect with the developer community.
 
-I work on the product architecture, backend, frontend, integrations, authentication, security, and platform development.
+I independently work on product planning, application architecture, backend and frontend development, integrations, authentication, security, and testing.
 
 **Technology Stack**
 
-- Backend: Java 21, Spring Boot, Spring Security, Spring Data JPA, Hibernate
-- Frontend: Next.js, React, TypeScript, Tailwind CSS
-- Database & Cache: MySQL, Redis
-- Authentication: JWT, Refresh Tokens, Google OAuth, GitHub OAuth
-- Real-Time: WebSocket, STOMP, SockJS
-- Testing: JUnit 5, Spring Boot Test, Swagger/OpenAPI
-- Infrastructure: Docker, Linux
+| Area | Technologies |
+|---|---|
+| Backend | Java 21, Spring Boot, Spring Security, Spring Data JPA, Hibernate |
+| Frontend | Next.js, React, TypeScript, Tailwind CSS |
+| Database & Cache | MySQL, Redis |
+| Authentication | JWT, Refresh Tokens, Google OAuth, GitHub OAuth |
+| Real-Time | WebSocket, STOMP, SockJS |
+| Testing & APIs | JUnit 5, Spring Boot Test, Swagger/OpenAPI, Postman |
+| Infrastructure | Docker, Linux |
 
 **Core Features**
 
-- Developer registration, login, and account security.
+- User registration, login, and account security.
 - Developer profiles and social networking.
 - Technical content publishing and engagement.
 - Real-time messaging and notifications.
@@ -95,13 +109,13 @@ I work on the product architecture, backend, frontend, integrations, authenticat
 
 **KodeCapsule Ecosystem**
 
-| Platform                                                  | Purpose                            |
-| --------------------------------------------------------- | ---------------------------------- |
-| [KodeCapsule](https://www.kodecapsule.com/)               | Official company website           |
-| [KodeCapsule Learn](https://learn.kodecapsule.com/)       | Programming and developer learning |
-| [KodeCapsule Tools](https://tools.kodecapsule.com/)       | Developer tools                    |
-| [KodeCapsule Connect](https://connect.kodecapsule.com/)   | Developer community                |
-| [KodeCapsule Compiler](https://compiler.kodecapsule.com/) | Online programming compiler        |
+| Platform | Description |
+|---|---|
+| 🌐 [KodeCapsule](https://www.kodecapsule.com/) | Official company website |
+| 📚 [KodeCapsule Learn](https://learn.kodecapsule.com/) | Programming and developer learning |
+| 🧰 [KodeCapsule Tools](https://tools.kodecapsule.com/) | Developer tools |
+| 🤝 [KodeCapsule Connect](https://connect.kodecapsule.com/) | Developer community |
+| 💻 [KodeCapsule Compiler](https://compiler.kodecapsule.com/) | Online programming compiler |
 
 **GitHub Resources**
 
@@ -109,7 +123,7 @@ I work on the product architecture, backend, frontend, integrations, authenticat
 - [Developer Community Repository](https://github.com/kodecapsules/community)
 - [Code Snippets Repository](https://github.com/kodecapsules/code-snippets)
 
-*Note: The main KodeCapsule application source code is maintained in a private repository.*
+*The main KodeCapsule application source code is maintained in a private repository.*
 
 ---
 
@@ -117,7 +131,13 @@ I work on the product architecture, backend, frontend, integrations, authenticat
 
 A Retrieval-Augmented Generation application that allows users to upload PDF documents and ask questions based on their content.
 
-**Technology Stack:** Python · FastAPI · LangChain · ChromaDB · Ollama
+**Technology Stack**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,fastapi" alt="Python and FastAPI" />
+</p>
+
+Python · FastAPI · LangChain · ChromaDB · Ollama
 
 **Key Features**
 
@@ -128,18 +148,22 @@ A Retrieval-Augmented Generation application that allows users to upload PDF doc
 - Source filename and chunk metadata.
 - Dataset isolation during retrieval.
 
-🔗 [View Source Code](https://github.com/dheeraj9307/rag-generator)
+🔗 **[View RAG Generator Source Code](https://github.com/dheeraj9307/rag-generator)**
 
 ---
 
 ### 3. Personal Portfolio
 
-A responsive portfolio website showcasing my technical skills, projects, and professional background.
+A responsive portfolio website showcasing my technical skills, featured projects, and professional background.
 
-**Technology Stack:** HTML5 · CSS3 · JavaScript
+**Technology Stack**
 
-- 🌐 [Live Portfolio](https://dheeraj9307.github.io/portfolio/)
-- 💻 [Source Code](https://github.com/dheeraj9307/portfolio)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS and JavaScript" />
+</p>
+
+- 🌐 [Visit My Portfolio](https://dheeraj9307.github.io/portfolio/)
+- 💻 [View Portfolio Source Code](https://github.com/dheeraj9307/portfolio)
 
 ---
 
@@ -147,9 +171,15 @@ A responsive portfolio website showcasing my technical skills, projects, and pro
 
 My professional experience includes Java backend development, enterprise application maintenance, backend validation, testing, defect resolution, integrations, and security improvements.
 
-**Technologies used across professional projects:**
+**Areas of Experience**
 
-Java · Spring Boot · REST APIs · SQL · JUnit · Mockito · Maven · Git · Azure DevOps · AWS
+- Java and Spring Boot backend development.
+- REST API development and integration.
+- Enterprise application maintenance and troubleshooting.
+- Unit testing and backend validation.
+- Dependency vulnerability remediation and security improvements.
+- Azure integrations and enterprise development workflows.
+- Git, Maven, and collaborative development practices.
 
 ---
 
@@ -157,28 +187,44 @@ Java · Spring Boot · REST APIs · SQL · JUnit · Mockito · Maven · Git · A
 
 **Bachelor of Technology (B.Tech.)**
 
-Computer Science and Engineering
-Dr. A.P.J. Abdul Kalam Technical University (AKTU)
+Computer Science and Engineering  
+Dr. A.P.J. Abdul Kalam Technical University (AKTU)  
 2019–2023
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dheeraj9307&show_icons=true&hide_border=true&rank_icon=github" alt="Dheeraj's GitHub statistics" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dheeraj9307&hide_border=true" alt="GitHub contribution streak" />
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://www.linkedin.com/in/dheeraj-patel-6384361a8/](https://www.linkedin.com/in/dheeraj-patel-6384361a8/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/dheeraj9307](https://github.com/dheeraj9307)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.kodecapsule.com/](https://www.kodecapsule.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/KodeCapsule-Visit-red?style=for-the-badge](https://img.shields.io/badge/KodeCapsule-Visit-red?style=for-the-badge)" alt="KodeCapsule"/>
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/dheeraj-patel-6384361a8/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/dheeraj9307">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="https://www.kodecapsule.com/">
+    <img src="https://img.shields.io/badge/KodeCapsule-Visit-red?style=for-the-badge" alt="KodeCapsule" />
+  </a>
+</p>
 
-📧 **Email:** [dheeraj.patel1602@gmail.com](mailto\:dheeraj.patel1602@gmail.com)
+📧 **Email:** [dheeraj.patel1602@gmail.com](mailto:dheeraj.patel1602@gmail.com)
 
 ---
 
-\<p align="center">   \<b>Connect. Learn. Build. Grow.\</b>   \<br/>   Thanks for visiting my GitHub profile! ⭐ \</p>
+<p align="center">
+  <b>Connect. Learn. Build. Grow.</b>
+  <br/>
+  Thanks for visiting my GitHub profile! ⭐
+</p>
